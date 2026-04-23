@@ -3,157 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="">
+    <title>Harsh Agarwal | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-    <div class="bg_image">
-        <!-- <img src="bg_image.jpg"> -->
-    </div>
     <nav class="navbar">
-        <div class="nav_main">
-            <h2 style="color: rgb(64, 136, 178)">Harsh Agarwal</h2>
-            <ul>
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
+        <div class="logo">HA.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-        <div class="nav_second">
-            <ul>
-            <li><a href="static/Resume.pdf" target="_blank">Resume</a></li>
+            <li><a href="#skills">Skills</a></li>
         </ul>
-        </div>
-        
     </nav>
-    <br>
-    <section class="hero" id="hero">
-        <div class="hero_child">
-            <img src="images\Portfolio_img.jpeg" alt="Profile Picture">
-            <p>
-                Welcome to my Portfolio!<br>
-                I am <b><i>Harsh Agarwal</i></b>.<br>
-                I am a passionate developer. Always open to learn and grow.<br>
-                Let's build something great together!
-            </p>
+
+    <section id="home" class="hero section-hidden">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Harsh Agarwal">Harsh Agarwal</h1>
+            <h3>Data Scientist | ML Engineer | Full-Stack Developer</h3>
+            <p>Integrated Master's of Computer Applications & Diploma in Deep Learning.</p>
+            <div class="social-links">
+                <a href="https://github.com/agarwalharsh2156" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:agarwalharsh2156@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
         </div>
     </section>
-    <br>
-    <section class="skills" id="skills">
-        <h1>Skills</h1>
-        <div class="skills_container">
-            <div class="skill">
-                HTML
+
+    <section id="experience" class="section-hidden">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Data Science and ML Intern</h3>
+                <h4>AY Technologies | Nov 2024 - Jan 2026</h4>
+                <p>Developed machine learning models and analyzed data using Python and data science libraries.</p>
             </div>
-            <div class="skill">
-                CSS
+            <div class="timeline-item">
+                <h3>Teaching Assistant Intern</h3>
+                <h4>Parul University | Sep 2023 - Jan 2024</h4>
+                <p>Assisted in teaching C programming to BCA 1st-year students, conducted tutorials, and graded assignments.</p>
             </div>
-            <div class="skill">
-                JS
-            </div>
-            <div class="skill">
-                DJango
-            </div>
-            <div class="skill">
-                ML
-            </div>
-            <div class="skill">
-                DL
-            </div>
-            <div class="skill">
-                Angular
-            </div>
-            <div class="skill">
-                React
-            </div>
-            <div class="skill">
-                GitHub
-            </div>
-            <div class="skill">
-                Git
-            </div>
-            
         </div>
     </section>
-    <br>
-    <section class="projects" id="projects">
-        <h1>Projects</h1>
-        <div class="project_container">
-            <div class="project">
-                <img src="images/rentals.png">
-                <div class="project_content">
-                    <h2>Rental Management System</h2>
-                    <p>
-                    Backend implemented using Django. It helps both Tenants and Landlords to manage their rental effeciently and effectively.
-                    </p>
-                </div>
-                <div class="project_links">
-                    <a href="#" target="_blank">Live Link</a>
-                    <a href="https://github.com/agarwalharsh2156/rental_management_system.git" target="_blank">GitHub</a>
-                </div>
+
+    <section id="projects" class="section-hidden">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Crowd Density Estimation</h3>
+                <p>MVP estimating crowd count and density maps using SOTA ML algorithms (DM-Count, CSR-Net).</p>
+                <div class="tags"><span>Machine Learning</span><span>Python</span></div>
             </div>
-            <div class="project">
-                <img src="images/weather.png">
-                <div class="project_content">
-                    <h2>Weather App</h2>
-                    <p>
-                        It's a React based front-end web application, fetching weather data from the API hosted by OpenWeather.
-                    </p>
-                </div>
-                <div class="project_links">
-                    <a href="https://weather-app-git-main-harsh-agarwals-projects-3254c9b3.vercel.app" target="_blank">Live Link</a>
-                    <a href="https://github.com/agarwalharsh2156/WeatherApp.git" target="_blank">GitHub</a>
-                </div>
+            <div class="card">
+                <h3>DevSearch</h3>
+                <p>Platform for developers to showcase projects, gather feedback, and engage in real-time chats.</p>
+                <div class="tags"><span>Django</span><span>JS</span><span>SQLite</span></div>
             </div>
-            <div class="project">
-                <img src="images/gsheets.png">
-                <div class="project_content">
-                    <h2>Google Sheets Clone</h2>
-                    <p>
-                        A JS implemented Google Sheets Clone, with minimal working features of Google Sheets.
-                    </p>
-                </div>
-                <div class="project_links">
-                    <a href="https://agarwalharsh2156.github.io/google_sheets_clone/" target="_blank">Live Link</a>
-                    <a href="https://github.com/agarwalharsh2156/google_sheets_clone.git" target="_blank">GitHub</a>
-                </div>
+            <div class="card">
+                <h3>Rental Management System</h3>
+                <p>Property management system with tenant tracking, maintenance requests, and Stripe payments.</p>
+                <div class="tags"><span>Django</span><span>MySQL</span><span>Stripe</span></div>
             </div>
-            <div class="project">
-                <img src="images/stu_mng_sys.png">
-                <div class="project_content">
-                    <h2>Student Management System</h2>
-                    <p>
-                        A simple Student Management System to fetch student data from an API and perform searching and sorting on the same.
-                    </p>
-                </div>
-                <div class="project_links">
-                    <a href="https://agarwalharsh2156.github.io/stu_mang_sys_accio/" target="_blank">Live Link</a>
-                    <a href="https://github.com/agarwalharsh2156/stu_mang_sys_accio.git" target="_blank">GitHub</a>
-                </div>
+            <div class="card">
+                <h3>Bank Customer Churn</h3>
+                <p>Comparison pipeline predicting churn with >84% accuracy, featuring Explainable AI (SHAP).</p>
+                <div class="tags"><span>Supervised Learning</span><span>SHAP</span></div>
             </div>
-        </div> 
-    </section>
-    <br>
-    <section class="contact" id="contact">
-        <div class="contact_container">
-            <h1>Contact Me</h1>
-            <form action="">
-                <input type="text" placeholder="Name" required>
-                <input type="email" placeholder="Email" required>
-                <textarea name="" id="" cols="30" rows="10" placeholder="Message"></textarea>
-                <button type="submit">Send</button>
-            </form>
         </div>
     </section>
+
+    <section id="skills" class="section-hidden">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-container">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">MySQL</span>
+        </div>
+    </section>
+
     <footer>
-        <div class="footer_container">
-            <div class="social_links">
-                <a href="https://www.linkedin.com/in/harsh-agarwal-199a5b250/" target="_blank">LinkedIn</a>
-                <a href="https://github.com/agarwalharsh2156/" target="_blank">GitHub</a>
-            </div>
-        </div>
+        <p>© 2026 Harsh Agarwal. Built from scratch.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
